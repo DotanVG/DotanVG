@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/profile/hero.svg" width="100%" alt="Dotan Veretzky. Systems that connect. Worlds you can play. Integration QA at Zota, practical AI tooling, and game development." />
+  <img src="assets/profile/hero.svg" width="100%" alt="Dotan Veretzky. Systems that connect. Worlds you can play. AI Operations at Zota, software engineering, and indie game development." />
 </p>
 
 <p align="center">
-  <img src="assets/profile/tagline.svg" width="90%" alt="Software Engineer · Integration QA Specialist · Practical AI Tools · Game Dev Enthusiast · Always building, always learning" />
+  <img src="assets/profile/tagline.svg" width="90%" alt="Software Engineer · AI Ops Specialist · Practical AI Tools · Indie Game Developer · Always building, always learning" />
 </p>
 
 <p align="center">
@@ -15,7 +15,9 @@
 
 <a href="https://dotanv.vercel.app/"><img align="right" src="assets/profile/mini-dotan-greeting.gif" width="104" alt="Mini Dotan blinks and waves hello. Meet him on my personal website." /></a>
 
-I'm **Dotan**, a software engineer and **Integration QA Specialist at Zota**, based in Be'er Sheva, Israel. My background is in Electronics & Computers practical engineering.
+I'm **Dotan**, a software engineer, indie game developer, and **AI Ops Specialist at Zota**, based in Be'er Sheva, Israel. My background is in Electronics & Computers practical engineering.
+
+At Zota, I build knowledge bases and reusable AI skills to reduce manual work. I work with vendors on AI solutions and help develop, test, and monitor customer-facing AI agents that answer questions and create support tickets when needed.
 
 I work at the intersection of **API integrations, practical AI tools, and game development**. I'm interested in how systems behave at their edges, how to prevent regressions, and how to make a game feel good to play.
 
